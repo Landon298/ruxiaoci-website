@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>非遗IP工坊 - 预约体验</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <div class="logo-title">
+        <div class="logo-icon"><img src="images/logo2.png" alt="logo"></div>
+        非遗IP工坊
+    </div>
+    <nav class="nav-menu">
+        <a href="index.html">首页</a>
+        <a href="ip-detail.html">汝瓷介绍</a>
+        <a href="workshop-story.html">工坊故事</a>
+        <a href="handmade.html">手作体验</a>
+        <a href="mall.html">文创商城</a>
+        <a href="contact.html">联系我们</a>
+    </nav>
+</header>
+
+<section class="page-container">
+    <div class="page-title">
+        <h2>预约体验</h2>
+        <div class="decor-line"></div>
+        <p class="page-subtitle">填写预约信息，开启您的汝瓷手作之旅</p>
+    </div>
+
+    <div class="booking-container">
+        <div class="booking-form">
+            <h3 class="form-title">预约信息</h3>
+            
+            <form id="bookingForm">
+                <div class="form-group">
+                    <label for="name">姓名 <span class="required">*</span></label>
+                    <input type="text" id="name" name="name" placeholder="请输入您的姓名" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">手机号码 <span class="required">*</span></label>
+                    <input type="tel" id="phone" name="phone" placeholder="请输入手机号码" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="package">体验套餐 <span class="required">*</span></label>
+                    <select id="package" name="package" required>
+                        <option value="">请选择体验套餐</option>
+                        <option value="lapei">入门拉坯体验（1小时）- ¥99/人</option>
+                        <option value="shangyou">进阶上釉体验（2小时）- ¥199/人</option>
+                        <option value="qinzi">亲子手作套餐（2.5小时）- ¥299/1大1小</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="date">预约日期 <span class="required">*</span></label>
+                    <input type="date" id="date" name="date" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="time">预约时段 <span class="required">*</span></label>
+                    <select id="time" name="time" required>
+                        <option value="">请选择时段</option>
+                        <option value="morning1">上午 9:00-10:00</option>
+                        <option value="morning2">上午 10:30-11:30</option>
+                        <option value="afternoon1">下午 14:00-15:00</option>
+                        <option value="afternoon2">下午 15:30-16:30</option>
+                        <option value="afternoon3">下午 17:00-18:00</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="people">人数</label>
+                    <select id="people" name="people">
+                        <option value="1">1人</option>
+                        <option value="2">2人</option>
+                        <option value="3">3人</option>
+                        <option value="4">4人</option>
+                        <option value="5">5人及以上</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">备注信息</label>
+                    <textarea id="message" name="message" rows="4" placeholder="如有特殊需求或问题，请在此留言"></textarea>
+                </div>
+
+                <div class="form-group">
+                    <input type="checkbox" id="agree" name="agree" required>
+                    <label for="agree">我已阅读并同意《预约须知》</label>
+                </div>
+
+                <button type="submit" class="submit-btn">提交预约</button>
+            </form>
+        </div>
+
+        <div class="booking-info">
+            <h3 class="info-title">预约须知</h3>
+            <div class="info-content">
+                <div class="info-item">
+                    <span class="info-icon">📅</span>
+                    <div>
+                        <h4>提前预约</h4>
+                        <p>请至少提前1天预约，以便我们为您准备物料</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <span class="info-icon">⏰</span>
+                    <div>
+                        <h4>准时到达</h4>
+                        <p>请准时到达工坊，体验时间将准时开始</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <span class="info-icon">💰</span>
+                    <div>
+                        <h4>取消政策</h4>
+                        <p>如需取消，请提前24小时通知</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <span class="info-icon">👨‍👩‍👧</span>
+                    <div>
+                        <h4>儿童说明</h4>
+                        <p>儿童需家长陪同参与体验</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-info">
+                <h4>联系我们</h4>
+                <p>📞 预约热线：400-888-8888</p>
+                <p>📧 邮箱：booking@feiyi-ip.com</p>
+                <p>📍 地址：河南省汝州市汝瓷文化产业园</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="footer-top"></div>
+    <div class="footer-logo">
+        <div class="logo-icon"><img src="images/logo2.png" alt="logo"></div>
+        非遗IP工坊
+    </div>
+    <div class="footer-copyright">非遗IP工坊 © 2025 版权所有</div>
+    <div class="footer-icon">
+        <span>💬</span><span>📢</span><span>📷</span>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

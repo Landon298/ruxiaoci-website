@@ -1,0 +1,8 @@
+# 备份与临时文件
+*.bak
+test.html
+
+# 系统/编辑器文件
+.DS_Store
+Thumbs.db
+desktop.ini

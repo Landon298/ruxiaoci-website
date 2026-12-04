@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>非遗IP工坊 - 商品详情</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <div class="logo-title">
+        <div class="logo-icon"><img src="images/logo2.png" alt="logo"></div>
+        非遗IP工坊
+    </div>
+    <nav class="nav-menu">
+        <a href="index.html">首页</a>
+        <a href="ip-detail.html">汝瓷介绍</a>
+        <a href="workshop-story.html">工坊故事</a>
+        <a href="handmade.html">手作体验</a>
+        <a href="mall.html">文创商城</a>
+        <a href="contact.html">联系我们</a>
+    </nav>
+</header>
+
+<section class="page-container">
+    <div class="product-detail-container" id="productDetail">
+        <div class="detail-image">
+            <img src="images/摆件.png" alt="产品图片" id="detailImg">
+        </div>
+        <div class="detail-info">
+            <h2 class="detail-title" id="detailTitle">汝小瓷IP摆件</h2>
+            <p class="detail-price" id="detailPrice">¥129</p>
+            <div class="detail-desc" id="detailDesc">
+                <p>汝瓷工艺，温润精致</p>
+            </div>
+            <div class="detail-specs" id="detailSpecs">
+                <div class="spec-item">
+                    <span class="spec-label">材质</span>
+                    <span class="spec-value">优质汝瓷</span>
+                </div>
+                <div class="spec-item">
+                    <span class="spec-label">尺寸</span>
+                    <span class="spec-value">约8cm x 8cm</span>
+                </div>
+                <div class="spec-item">
+                    <span class="spec-label">工艺</span>
+                    <span class="spec-value">手工制作</span>
+                </div>
+                <div class="spec-item">
+                    <span class="spec-label">包装</span>
+                    <span class="spec-value">精美礼盒包装</span>
+                </div>
+            </div>
+            <div class="detail-actions">
+                <button class="add-cart-btn" onclick="buyNow()">立即购买</button>
+                <button class="back-btn" onclick="addToCart()">加入购物车</button>
+            </div>
+            <div class="detail-features">
+                <h3>产品特点</h3>
+                <ul id="detailFeatures">
+                    <li>采用正宗汝瓷工艺，天青色釉面温润如玉</li>
+                    <li>手工精心制作，每件作品独一无二</li>
+                    <li>可作家居装饰或礼品赠送</li>
+                    <li>配有精美包装盒，适合送礼</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="footer-top"></div>
+    <div class="footer-logo">
+        <div class="logo-icon"><img src="images/logo2.png" alt="logo"></div>
+        非遗IP工坊
+    </div>
+    <div class="footer-copyright">非遗IP工坊 © 2025 版权所有</div>
+    <div class="footer-icon">
+        <span>💬</span><span>📢</span><span>📷</span>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+<script>
+const products = {
+    'baojian': {
+        name: '汝小瓷IP摆件',
+        price: '¥129',
+        img: 'images/摆件.png',
+        shortDesc: '汝瓷工艺，温润精致',
+        specs: {
+            '材质': '优质汝瓷',
+            '尺寸': '约8cm x 8cm',
+            '工艺': '手工制作',
+            '包装': '精美礼盒包装'
+        },
+        features: [
+            '采用正宗汝瓷工艺，天青色釉面温润如玉',
+            '手工精心制作，每件作品独一无二',
+            '可作家居装饰或礼品赠送',
+            '配有精美包装盒，适合送礼'
+        ]
+    },
+    'xiangxun': {
+        name: '汝瓷天青香薰',
+        price: '¥99',
+        img: 'images/香薰.png',
+        shortDesc: '香味清透，送礼自用皆宜',
+        specs: {
+            '材质': '汝瓷香薰器 + 天然香薰精油',
+            '尺寸': '约6cm x 6cm x 10cm',
+            '香型': '檀香、沉香、桂花可选',
+            '包装': '精美礼盒包装'
+        },
+        features: [
+            '采用正宗汝瓷工艺，器型优美',
+            '搭配天然植物香薰精油，香气持久',
+            '可用于客厅、卧室、书房等',
+            '既是香器也是装饰品'
+        ]
+    },
+    'jingzi': {
+        name: '汝小瓷镜子',
+        price: '¥39',
+        img: 'images/镜子.png',
+        shortDesc: '质感陶瓷，防雾镜面',
+        specs: {
+            '材质': '汝瓷边框 + 防雾玻璃镜面',
+            '尺寸': '直径约7cm',
+            '工艺': '釉下彩工艺',
+            '包装': '简易包装'
+        },
+        features: [
+            '汝瓷边框，手感温润',
+            '防雾镜面设计实用贴心',
+            '小巧精致，便于携带',
+            '适合日常使用或作为小礼品'
+        ]
+    },
+    'yaoshichou': {
+        name: '汝小瓷钥匙扣',
+        price: '¥29',
+        img: 'images/钥匙扣.png',
+        shortDesc: '小巧温润，随身好物',
+        specs: {
+            '材质': '优质汝瓷 + 金属配件',
+            '尺寸': '约3cm x 3cm',
+            '工艺': '手工微雕',
+            '包装': 'OPP袋包装'
+        },
+        features: [
+            '小巧精致，方便携带',
+            '汝瓷温润手感，寓意吉祥',
+            '金属扣环，坚固耐用',
+            '可作为包挂或手机挂件'
+        ]
+    }
+};
+
+function loadProduct() {
+    const urlParams = new URLSearchParams(window.location.search);
+    const productId = urlParams.get('product') || 'baojian';
+    const product = products[productId];
+
+    if (product) {
+        document.getElementById('detailTitle').textContent = product.name;
+        document.getElementById('detailPrice').textContent = product.price;
+        document.getElementById('detailImg').src = product.img;
+        document.getElementById('detailDesc').innerHTML = `<p>${product.shortDesc}</p>`;
+        document.title = `非遗IP工坊 - ${product.name}`;
+
+        let specsHtml = '';
+        for (const [key, value] of Object.entries(product.specs)) {
+            specsHtml += `<div class="spec-item"><span class="spec-label">${key}</span><span class="spec-value">${value}</span></div>`;
+        }
+        document.getElementById('detailSpecs').innerHTML = specsHtml;
+
+        let featuresHtml = '';
+        product.features.forEach(feature => {
+            featuresHtml += `<li>${feature}</li>`;
+        });
+        document.getElementById('detailFeatures').innerHTML = featuresHtml;
+    }
+}
+
+function addToCart() {
+    const urlParams = new URLSearchParams(window.location.search);
+    const productId = urlParams.get('product') || 'baojian';
+    const product = products[productId];
+    alert(`已将"${product.name}"加入购物车！`);
+}
+
+function buyNow() {
+    const urlParams = new URLSearchParams(window.location.search);
+    const productId = urlParams.get('product') || 'baojian';
+    const product = products[productId];
+    alert(`正在购买"${product.name}"，价格：${product.price}`);
+}
+
+loadProduct();
+</script>
+</body>
+</html>
